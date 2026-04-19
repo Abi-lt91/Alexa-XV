@@ -327,11 +327,11 @@ button {
 
 
 
+
 /* Este es el contenedor grande que ocupa todo el fondo */
 .background-invitacion {
     background-color: #efd4d2; /* Un rosita muy suave, cámbialo si prefieres otro */
     width: 100%;
-    height: 500px;
     min-height: 100vh;
     display: flex;
     align-items: center;
@@ -341,8 +341,8 @@ button {
 
 .carousel-wrapper {
     text-align: center;
-    max-width: 500px; /* Ajusta el ancho a tu gusto */
-    
+    width: 100%;
+    max-width: 800px; /* Ajusta el ancho a tu gusto */
     margin: 50px auto;
     color: #f4dddd;
 }
@@ -361,8 +361,8 @@ button {
 }
 
 .carousel-slide {
-    width: 900px;  /* Ancho fijo para todas */
-    height: 500px; /* Alto fijo para todas */
+    width: 100%;  /* Ancho fijo para todas */
+    max-width: 600px;
     overflow: hidden;
     border-radius: 20px;
     box-shadow: 0 8px 25px rgba(0,0,0,0.05);
@@ -375,8 +375,7 @@ button {
 .carousel-slide img {
     width: 100%;
     height: 100%;
-    /* ESTO ES LO MÁS IMPORTANTE: hace que todas midan lo mismo sin deformarse */
-    object-fit: cover; 
+   object-fit: cover; 
     object-position: center;
     display: none;
 }
@@ -413,6 +412,7 @@ button {
 
 .prev { left: -60px; }
 .next { right: -60px; }
+
 
 
 
