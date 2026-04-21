@@ -326,17 +326,44 @@ button {
 }
 
 
+/* --- 1. RESPONSIVIDAD GENERAL --- */
+
+/* Ajuste de textos y contenedores para móviles */
+@media (max-width: 600px) {
+    #countdown { gap: 10px; margin: 20px 10px; }
+    #countdown div { padding: 15px; }
+    #countdown span { font-size: 24px; }
+    
+    .frase, .final { font-size: 24px !important; }
+    .marco h3 { font-size: 22px !important; }
+    .nombres { font-size: 20px !important; }
+    .marco { padding: 40px 20px; }
+
+    .eventos h1, .itinerario h1, .confirmacion h1, .regalos h1, .titulo-fotos {
+        font-size: 38px !important;
+    }
+    
+    .btn { padding: 10px 80px; } /* Botón más pequeño en móvil */
+    
+    /* Evitar que los textos se corten por la animación 'escribir' */
+    .animar {
+        white-space: normal; 
+        width: 100% !important;
+        border-right: none;
+        animation: aparecer 1s ease forwards; /* Cambiamos escritura por fade en móvil */
+    }
+}
 
 
 /* Este es el contenedor grande que ocupa todo el fondo */
 .background-invitacion {
-    background-color: #efd4d2; /* Un rosita muy suave, cámbialo si prefieres otro */
+   background-color: #efd4d2;
     width: 100%;
-    min-height: 100vh;
+    min-height: auto; /* Cambiado de 100vh a auto para que no sea tan alto */
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 20px 0;
+    padding: 40px 0;
 }
 
 .carousel-wrapper {
@@ -361,23 +388,20 @@ button {
 }
 
 .carousel-slide {
-    width: 100%;  /* Ancho fijo para todas */
+   width: 100%;
+    aspect-ratio: 16 / 9; /* Esto lo hace un rectángulo horizontal constante */
     max-width: 600px;
     overflow: hidden;
     border-radius: 20px;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
-    display: flex;
-    justify-content: center;
-    align-items: center;
     background-color: #fff;
+    display: block; /* Cambiado de flex para el control de imagen */
 }
 
 .carousel-slide img {
     width: 100%;
     height: 100%;
-   object-fit: cover; 
+    object-fit: cover; /* Esto hace que la foto rellene el rectángulo sin deformarse */
     object-position: center;
-    display: none;
 }
 
 /* Efecto de transición suave */
@@ -412,7 +436,6 @@ button {
 
 .prev { left: -60px; }
 .next { right: -60px; }
-
 
 
 
